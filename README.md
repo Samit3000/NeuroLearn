@@ -1,4 +1,4 @@
-# NeuroLearn - SEM 4 SOFTWARE ENGINEERING AND JAVA PROJECT
+# NeuroLearn 
 
 
 ## Adaptive, AI-Assisted Learning Platform
